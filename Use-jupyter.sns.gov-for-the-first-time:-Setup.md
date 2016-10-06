@@ -13,9 +13,9 @@ to connect to SNS analysis cluster using thinlinc.
 ## Set up jupyter notebook environment
 All the following steps happen inside the thinlinc window of the SNS analysis cluster.
 
-1. Open https://jupyter.sns.gov in a browser
+1. Open a browser
   ![open-browser](https://cloud.githubusercontent.com/assets/1796155/19162492/1a33ae56-8bc6-11e6-932b-2be341adc597.png)
-2. Log in
+2. Browse to https://jupyter.sns.gov and log in
   ![jupyter-login](https://cloud.githubusercontent.com/assets/1796155/19162487/1a2d20d6-8bc6-11e6-8b40-097893dc69cd.png)
 3. Create a new notebook. Make sure you click "SNS jupyter environment"
   ![new-sje-nb-for-setup](https://cloud.githubusercontent.com/assets/1796155/19162490/1a310016-8bc6-11e6-8007-ddd8350a4a45.png)
